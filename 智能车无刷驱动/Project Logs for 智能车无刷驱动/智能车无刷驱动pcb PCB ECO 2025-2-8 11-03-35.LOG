@@ -1,0 +1,26 @@
+Removed Pin From Net: NetName=VSB2 Pin=C87-1
+Removed Pin From Net: NetName=VSB2 Pin=U5-15
+Added Component: Designator=D13(SOD-123-FL)
+Add component (AddParameter): Name = "Imax"; Value = "500mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price(RMB)"; Value = "0.000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=P?(HDR2X5-OB)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SWD"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=VSC2 Pin=C87-1
+Added Pin To Net: NetName=VCC3V3 Pin=D13-K
+Added Pin To Net: NetName=RST Pin=P?-1
+Added Pin To Net: NetName=DBG_RX Pin=P?-2
+Added Pin To Net: NetName=DBG_TX Pin=P?-4
+Added Pin To Net: NetName=SWCLK Pin=P?-7
+Added Pin To Net: NetName=SWDIO Pin=P?-9
+Added Pin To Net: NetName=VCC3V3 Pin=P?-10
+Added Pin To Net: NetName=VSC2 Pin=U5-15
+Added Pin To Net: NetName=NetD13_A Pin=D13-A
+Added Pin To Net: NetName=NetD13_A Pin=P?-6
+Added Pin To Net: NetName=NetD13_A Pin=P?-8
+Added Net: Name=NetD13_A
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component D13 SMF3.3A
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component P? SWD Header 5x2
+Added Room: Name=智能车无刷驱动原理图

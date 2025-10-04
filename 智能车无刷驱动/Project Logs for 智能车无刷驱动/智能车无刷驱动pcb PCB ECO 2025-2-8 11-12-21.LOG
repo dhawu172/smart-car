@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=VSC2 Pin=C87-1
+Removed Pin From Net: NetName=VSC2 Pin=U5-15
+Change Component Designator: OldDesignator=P1 NewDesignator=P?
+Added Pin To Net: NetName=VSB2 Pin=C87-1
+Added Pin To Net: NetName=VSB2 Pin=U5-15
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component P? SWD Header 5x2
+Added Room: Name=智能车无刷驱动原理图

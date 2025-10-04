@@ -1,0 +1,11 @@
+Added Component: Designator=U2(SOP-8E)
+Added Pin To Net: NetName=NetC1_2 Pin=U2-1
+Added Pin To Net: NetName=VCCBAT Pin=U2-2
+Added Pin To Net: NetName=NetR3_1 Pin=U2-3
+Added Pin To Net: NetName=NetR5_2 Pin=U2-4
+Added Pin To Net: NetName=NetR1_1 Pin=U2-5
+Added Pin To Net: NetName=NetR4_2 Pin=U2-6
+Added Pin To Net: NetName=GND Pin=U2-7
+Added Pin To Net: NetName=NetC1_1 Pin=U2-8
+Added Member To Class: ClassName=TC264主板原理图 Member=Component U2 SCT2450
+Added Room: Name=TC264主板原理图

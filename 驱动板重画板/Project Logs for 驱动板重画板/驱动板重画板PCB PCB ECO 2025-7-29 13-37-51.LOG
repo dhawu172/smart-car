@@ -1,0 +1,992 @@
+Added Component: Designator=C1(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7uF"; VariantName = "[No Variations]"
+Added Component: Designator=C2(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Added Component: Designator=C3(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Added Component: Designator=C4(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7uF"; VariantName = "[No Variations]"
+Added Component: Designator=C5(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2.2uF"; VariantName = "[No Variations]"
+Added Component: Designator=C6(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Added Component: Designator=C7(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Added Component: Designator=C8(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Added Component: Designator=C9(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7uF"; VariantName = "[No Variations]"
+Added Component: Designator=C10(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7uF"; VariantName = "[No Variations]"
+Added Component: Designator=C11(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Added Component: Designator=C12(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Added Component: Designator=C13(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7uF"; VariantName = "[No Variations]"
+Added Component: Designator=C14(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10pF"; VariantName = "[No Variations]"
+Added Component: Designator=C15(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10pF"; VariantName = "[No Variations]"
+Added Component: Designator=C16(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Added Component: Designator=C17(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7uF"; VariantName = "[No Variations]"
+Added Component: Designator=C18(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Added Component: Designator=C21(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7uF"; VariantName = "[No Variations]"
+Added Component: Designator=C22(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Added Component: Designator=C23(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Added Component: Designator=C24(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "220pF"; VariantName = "[No Variations]"
+Added Component: Designator=C25(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Added Component: Designator=C29(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7uF"; VariantName = "[No Variations]"
+Added Component: Designator=C35(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7uF"; VariantName = "[No Variations]"
+Added Component: Designator=C46(470uf铝电解电容)
+Added Component: Designator=C47(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Added Component: Designator=C48(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Added Component: Designator=C49(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Added Component: Designator=C50(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Added Component: Designator=C51(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Added Component: Designator=C52(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Added Component: Designator=C53(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Added Component: Designator=C54(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Added Component: Designator=C75(470uf铝电解电容)
+Added Component: Designator=C76(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Added Component: Designator=C77(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Added Component: Designator=C78(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Added Component: Designator=C79(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Added Component: Designator=C80(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Added Component: Designator=C81(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Added Component: Designator=C82(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Added Component: Designator=C83(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Added Component: Designator=C84(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Added Component: Designator=C85(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7uF"; VariantName = "[No Variations]"
+Added Component: Designator=C86(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "220pF"; VariantName = "[No Variations]"
+Added Component: Designator=C87(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Added Component: Designator=C88(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Added Component: Designator=C89(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Added Component: Designator=C90(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7uF"; VariantName = "[No Variations]"
+Added Component: Designator=C91(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7uF"; VariantName = "[No Variations]"
+Added Component: Designator=C92(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Added Component: Designator=C93(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Added Component: Designator=C96(0603C)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22uF"; VariantName = "[No Variations]"
+Added Component: Designator=D5(SOD-123-FL)
+Add component (AddParameter): Name = "Imax"; Value = "500mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price(RMB)"; Value = "0.000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=D6(SMA[DO-214AC]-Bi)
+Add component (AddParameter): Name = "Imax"; Value = "500mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price(RMB)"; Value = "0.000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=D7(SOD-323)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "B5819WS"; VariantName = "[No Variations]"
+Added Component: Designator=D8(SMA[DO-214AC]-Bi)
+Add component (AddParameter): Name = "Imax"; Value = "500mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price(RMB)"; Value = "0.000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=D9(SOD-323)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "B5819WS"; VariantName = "[No Variations]"
+Added Component: Designator=D10(SOD-323)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "B5819WS"; VariantName = "[No Variations]"
+Added Component: Designator=D11(SOD-323)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "B5819WS"; VariantName = "[No Variations]"
+Added Component: Designator=D12(SOD-323)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "B5819WS"; VariantName = "[No Variations]"
+Added Component: Designator=D13(SOD-123-L)
+Add component (AddParameter): Name = "Price(RMB)"; Value = "0.000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Added Component: Designator=D14(SOD-323)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "B5819WS"; VariantName = "[No Variations]"
+Added Component: Designator=D15(SOD-323)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "B5819WS"; VariantName = "[No Variations]"
+Added Component: Designator=D16(SOD-323)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "B5819WS"; VariantName = "[No Variations]"
+Added Component: Designator=D17(SOD-123-L)
+Add component (AddParameter): Name = "Price(RMB)"; Value = "0.000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Added Component: Designator=FB1(INDC1005[0402]S)
+Add component (AddParameter): Name = "DCR"; Value = ".1m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Frequency"; Value = "@100MHz"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Imax"; Value = "500mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "2020-12-18"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "120R"; VariantName = "[No Variations]"
+Added Component: Designator=FB2(INDC1005[0402]S)
+Add component (AddParameter): Name = "DCR"; Value = ".1m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Frequency"; Value = "@100MHz"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Imax"; Value = "500mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "2020-12-18"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "120R"; VariantName = "[No Variations]"
+Added Component: Designator=L1(SLO2520)
+Add component (AddParameter): Name = "DCR"; Value = ".5m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Imax"; Value = "2A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price(RMB)"; Value = "0.000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7uH"; VariantName = "[No Variations]"
+Added Component: Designator=L2(SLO2520)
+Add component (AddParameter): Name = "DCR"; Value = ".5m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Imax"; Value = "2A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price(RMB)"; Value = "0.000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7uH"; VariantName = "[No Variations]"
+Added Component: Designator=LED1(LEDC1608(0603)-L)
+Add component (AddParameter): Name = "PartNumber"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price(RMB)"; Value = "0.00"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Added Component: Designator=LED2(LEDC1608(0603)-L)
+Add component (AddParameter): Name = "Color"; Value = "Blue"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PartNumber"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price(RMB)"; Value = "0.00"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Added Component: Designator=P1(XH2.54-3P-SH)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "XH2.54-3P"; VariantName = "[No Variations]"
+Added Component: Designator=P2(ZH1.5-6P-SH)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "ZH1.5-6P"; VariantName = "[No Variations]"
+Added Component: Designator=P3(ZH1.5-6P-SH)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "ZH1.5-6P"; VariantName = "[No Variations]"
+Added Component: Designator=P4(HDR2X5-OB)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SWD"; VariantName = "[No Variations]"
+Added Component: Designator=P5(WirePad-4x6)
+Added Component: Designator=P6(WirePad-4x6)
+Added Component: Designator=P7(WirePad-4x6)
+Added Component: Designator=P8(WirePad-4x6)
+Added Component: Designator=P9(WirePad-4x6)
+Added Component: Designator=P10(WirePad-4x6)
+Added Component: Designator=P11(WirePad-4x6)
+Added Component: Designator=P12(WirePad-4x6)
+Added Component: Designator=Q1(TSON3x3)
+Added Component: Designator=Q2(TSON3x3)
+Added Component: Designator=Q3(TSON3x3)
+Added Component: Designator=Q4(TSON3x3)
+Added Component: Designator=Q5(TSON3x3)
+Added Component: Designator=Q6(TSON3x3)
+Added Component: Designator=Q7(TSON3x3)
+Added Component: Designator=Q8(TSON3x3)
+Added Component: Designator=Q9(TSON3x3)
+Added Component: Designator=Q10(TSON3x3)
+Added Component: Designator=Q11(TSON3x3)
+Added Component: Designator=Q12(TSON3x3)
+Added Component: Designator=R1(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100R"; VariantName = "[No Variations]"
+Added Component: Designator=R2(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K"; VariantName = "[No Variations]"
+Added Component: Designator=R3(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Added Component: Designator=R4(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K"; VariantName = "[No Variations]"
+Added Component: Designator=R5(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100R"; VariantName = "[No Variations]"
+Added Component: Designator=R6(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0R"; VariantName = "[No Variations]"
+Added Component: Designator=R7(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100R"; VariantName = "[No Variations]"
+Added Component: Designator=R8(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100R"; VariantName = "[No Variations]"
+Added Component: Designator=R9(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0R"; VariantName = "[No Variations]"
+Added Component: Designator=R10(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7K"; VariantName = "[No Variations]"
+Added Component: Designator=R11(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100R"; VariantName = "[No Variations]"
+Added Component: Designator=R13(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Added Component: Designator=R14(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Added Component: Designator=R15(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Power"; Value = "1/8W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "73.2K"; VariantName = "[No Variations]"
+Added Component: Designator=R16(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7R"; VariantName = "[No Variations]"
+Added Component: Designator=R17(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7R"; VariantName = "[No Variations]"
+Added Component: Designator=R18(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7R"; VariantName = "[No Variations]"
+Added Component: Designator=R19(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K"; VariantName = "[No Variations]"
+Added Component: Designator=R20(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7R"; VariantName = "[No Variations]"
+Added Component: Designator=R21(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7R"; VariantName = "[No Variations]"
+Added Component: Designator=R22(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7R"; VariantName = "[No Variations]"
+Added Component: Designator=R23(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Power"; Value = "1/8W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "45.3K"; VariantName = "[No Variations]"
+Added Component: Designator=R24(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7R"; VariantName = "[No Variations]"
+Added Component: Designator=R25(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7R"; VariantName = "[No Variations]"
+Added Component: Designator=R26(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7R"; VariantName = "[No Variations]"
+Added Component: Designator=R27(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10K"; VariantName = "[No Variations]"
+Added Component: Designator=R28(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7R"; VariantName = "[No Variations]"
+Added Component: Designator=R29(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7R"; VariantName = "[No Variations]"
+Added Component: Designator=R30(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7R"; VariantName = "[No Variations]"
+Added Component: Designator=R77(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100R"; VariantName = "[No Variations]"
+Added Component: Designator=R78(RESC1608[0805]S-N)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100R"; VariantName = "[No Variations]"
+Added Component: Designator=S1(TS1145-B-A)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "KEY-TS1145"; VariantName = "[No Variations]"
+Added Component: Designator=S2(TS1145-B-A)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "KEY-TS1145"; VariantName = "[No Variations]"
+Added Component: Designator=U1(LQFP64_L)
+Added Component: Designator=U2(fd2288t)
+Added Component: Designator=U3(SOT-23-6)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "RY9121E"; VariantName = "[No Variations]"
+Added Component: Designator=U4(fd2288t)
+Added Component: Designator=U5(SOT-23-6)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "RY9121E"; VariantName = "[No Variations]"
+Added Component: Designator=Y1(X3225-4)
+Add component (AddParameter): Name = "Frequency"; Value = "16MHz"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Load_Capactiance"; Value = "20pF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=BATADC Pin=R8-2
+Added Pin To Net: NetName=BATADC Pin=U1-20
+Added Net: Name=BATADC
+Added Pin To Net: NetName=DBG_RX Pin=P4-2
+Added Pin To Net: NetName=DBG_RX Pin=U1-1
+Added Net: Name=DBG_RX
+Added Pin To Net: NetName=DBG_TX Pin=P4-4
+Added Pin To Net: NetName=DBG_TX Pin=U1-2
+Added Net: Name=DBG_TX
+Added Pin To Net: NetName=ECD1_CS Pin=P2-2
+Added Pin To Net: NetName=ECD1_CS Pin=U1-12
+Added Net: Name=ECD1_CS
+Added Pin To Net: NetName=ECD1_MISO Pin=P2-3
+Added Pin To Net: NetName=ECD1_MISO Pin=U1-9
+Added Net: Name=ECD1_MISO
+Added Pin To Net: NetName=ECD1_MOSI Pin=P2-4
+Added Pin To Net: NetName=ECD1_MOSI Pin=U1-10
+Added Net: Name=ECD1_MOSI
+Added Pin To Net: NetName=ECD1_SCLK Pin=P2-5
+Added Pin To Net: NetName=ECD1_SCLK Pin=U1-11
+Added Net: Name=ECD1_SCLK
+Added Pin To Net: NetName=ECD2_MISO Pin=P3-3
+Added Pin To Net: NetName=ECD2_MISO Pin=U1-34
+Added Net: Name=ECD2_MISO
+Added Pin To Net: NetName=ECD2_MOSI Pin=P3-4
+Added Pin To Net: NetName=ECD2_MOSI Pin=U1-35
+Added Net: Name=ECD2_MOSI
+Added Pin To Net: NetName=ECD2_SCLK Pin=P3-5
+Added Pin To Net: NetName=ECD2_SCLK Pin=U1-36
+Added Net: Name=ECD2_SCLK
+Added Pin To Net: NetName=ECO_IN Pin=C15-1
+Added Pin To Net: NetName=ECO_IN Pin=U1-52
+Added Pin To Net: NetName=ECO_IN Pin=Y1-1
+Added Net: Name=ECO_IN
+Added Pin To Net: NetName=ECO_OUT Pin=C14-2
+Added Pin To Net: NetName=ECO_OUT Pin=U1-53
+Added Pin To Net: NetName=ECO_OUT Pin=Y1-3
+Added Net: Name=ECO_OUT
+Added Pin To Net: NetName=EDC2_CS Pin=P3-2
+Added Pin To Net: NetName=EDC2_CS Pin=U1-37
+Added Net: Name=EDC2_CS
+Added Pin To Net: NetName=GND Pin=C1-1
+Added Pin To Net: NetName=GND Pin=C2-1
+Added Pin To Net: NetName=GND Pin=C3-1
+Added Pin To Net: NetName=GND Pin=C8-1
+Added Pin To Net: NetName=GND Pin=C9-1
+Added Pin To Net: NetName=GND Pin=C10-2
+Added Pin To Net: NetName=GND Pin=C11-1
+Added Pin To Net: NetName=GND Pin=C12-2
+Added Pin To Net: NetName=GND Pin=C13-1
+Added Pin To Net: NetName=GND Pin=C14-1
+Added Pin To Net: NetName=GND Pin=C15-2
+Added Pin To Net: NetName=GND Pin=C16-1
+Added Pin To Net: NetName=GND Pin=C17-1
+Added Pin To Net: NetName=GND Pin=C18-1
+Added Pin To Net: NetName=GND Pin=C22-2
+Added Pin To Net: NetName=GND Pin=C23-2
+Added Pin To Net: NetName=GND Pin=C25-1
+Added Pin To Net: NetName=GND Pin=C46-2
+Added Pin To Net: NetName=GND Pin=C47-2
+Added Pin To Net: NetName=GND Pin=C48-2
+Added Pin To Net: NetName=GND Pin=C49-2
+Added Pin To Net: NetName=GND Pin=C50-2
+Added Pin To Net: NetName=GND Pin=C51-2
+Added Pin To Net: NetName=GND Pin=C52-2
+Added Pin To Net: NetName=GND Pin=C53-2
+Added Pin To Net: NetName=GND Pin=C75-2
+Added Pin To Net: NetName=GND Pin=C76-1
+Added Pin To Net: NetName=GND Pin=C77-1
+Added Pin To Net: NetName=GND Pin=C78-1
+Added Pin To Net: NetName=GND Pin=C79-1
+Added Pin To Net: NetName=GND Pin=C80-1
+Added Pin To Net: NetName=GND Pin=C81-1
+Added Pin To Net: NetName=GND Pin=C82-1
+Added Pin To Net: NetName=GND Pin=C83-1
+Added Pin To Net: NetName=GND Pin=C84-2
+Added Pin To Net: NetName=GND Pin=C87-1
+Added Pin To Net: NetName=GND Pin=C88-2
+Added Pin To Net: NetName=GND Pin=C92-1
+Added Pin To Net: NetName=GND Pin=C93-2
+Added Pin To Net: NetName=GND Pin=C96-2
+Added Pin To Net: NetName=GND Pin=D5-A
+Added Pin To Net: NetName=GND Pin=D6-K
+Added Pin To Net: NetName=GND Pin=D8-A
+Added Pin To Net: NetName=GND Pin=D13-A
+Added Pin To Net: NetName=GND Pin=D17-A
+Added Pin To Net: NetName=GND Pin=FB2-1
+Added Pin To Net: NetName=GND Pin=LED1-C
+Added Pin To Net: NetName=GND Pin=P1-3
+Added Pin To Net: NetName=GND Pin=P2-1
+Added Pin To Net: NetName=GND Pin=P3-1
+Added Pin To Net: NetName=GND Pin=P4-6
+Added Pin To Net: NetName=GND Pin=P4-8
+Added Pin To Net: NetName=GND Pin=P6-1
+Added Pin To Net: NetName=GND Pin=Q4-3
+Added Pin To Net: NetName=GND Pin=Q4-3
+Added Pin To Net: NetName=GND Pin=Q4-3
+Added Pin To Net: NetName=GND Pin=Q5-3
+Added Pin To Net: NetName=GND Pin=Q5-3
+Added Pin To Net: NetName=GND Pin=Q5-3
+Added Pin To Net: NetName=GND Pin=Q6-3
+Added Pin To Net: NetName=GND Pin=Q6-3
+Added Pin To Net: NetName=GND Pin=Q6-3
+Added Pin To Net: NetName=GND Pin=Q10-3
+Added Pin To Net: NetName=GND Pin=Q10-3
+Added Pin To Net: NetName=GND Pin=Q10-3
+Added Pin To Net: NetName=GND Pin=Q11-3
+Added Pin To Net: NetName=GND Pin=Q11-3
+Added Pin To Net: NetName=GND Pin=Q11-3
+Added Pin To Net: NetName=GND Pin=Q12-3
+Added Pin To Net: NetName=GND Pin=Q12-3
+Added Pin To Net: NetName=GND Pin=Q12-3
+Added Pin To Net: NetName=GND Pin=R3-1
+Added Pin To Net: NetName=GND Pin=R19-1
+Added Pin To Net: NetName=GND Pin=R27-1
+Added Pin To Net: NetName=GND Pin=S1-1
+Added Pin To Net: NetName=GND Pin=S1-1
+Added Pin To Net: NetName=GND Pin=S2-1
+Added Pin To Net: NetName=GND Pin=S2-1
+Added Pin To Net: NetName=GND Pin=U1-17
+Added Pin To Net: NetName=GND Pin=U1-33
+Added Pin To Net: NetName=GND Pin=U1-49
+Added Pin To Net: NetName=GND Pin=U1-56
+Added Pin To Net: NetName=GND Pin=U1-57
+Added Pin To Net: NetName=GND Pin=U2-8
+Added Pin To Net: NetName=GND Pin=U3-2
+Added Pin To Net: NetName=GND Pin=U4-8
+Added Pin To Net: NetName=GND Pin=U5-2
+Added Pin To Net: NetName=GND Pin=Y1-2
+Added Pin To Net: NetName=GND Pin=Y1-4
+Added Net: Name=GND
+Added Pin To Net: NetName=HOA1 Pin=R24-1
+Added Pin To Net: NetName=HOA1 Pin=U4-19
+Added Net: Name=HOA1
+Added Pin To Net: NetName=HOA2 Pin=R16-1
+Added Pin To Net: NetName=HOA2 Pin=U2-19
+Added Net: Name=HOA2
+Added Pin To Net: NetName=HOB1 Pin=R25-1
+Added Pin To Net: NetName=HOB1 Pin=U4-16
+Added Net: Name=HOB1
+Added Pin To Net: NetName=HOB2 Pin=R17-1
+Added Pin To Net: NetName=HOB2 Pin=U2-16
+Added Net: Name=HOB2
+Added Pin To Net: NetName=HOC1 Pin=R26-1
+Added Pin To Net: NetName=HOC1 Pin=U4-13
+Added Net: Name=HOC1
+Added Pin To Net: NetName=HOC2 Pin=R18-1
+Added Pin To Net: NetName=HOC2 Pin=U2-13
+Added Net: Name=HOC2
+Added Pin To Net: NetName=KEYMOD Pin=R11-1
+Added Pin To Net: NetName=KEYMOD Pin=U1-15
+Added Net: Name=KEYMOD
+Added Pin To Net: NetName=LEDMOD Pin=LED2-C
+Added Pin To Net: NetName=LEDMOD Pin=U1-14
+Added Net: Name=LEDMOD
+Added Pin To Net: NetName=LOA1 Pin=R28-1
+Added Pin To Net: NetName=LOA1 Pin=U4-11
+Added Net: Name=LOA1
+Added Pin To Net: NetName=LOA2 Pin=R20-1
+Added Pin To Net: NetName=LOA2 Pin=U2-11
+Added Net: Name=LOA2
+Added Pin To Net: NetName=LOB1 Pin=R29-1
+Added Pin To Net: NetName=LOB1 Pin=U4-10
+Added Net: Name=LOB1
+Added Pin To Net: NetName=LOB2 Pin=R21-1
+Added Pin To Net: NetName=LOB2 Pin=U2-10
+Added Net: Name=LOB2
+Added Pin To Net: NetName=LOC1 Pin=R30-1
+Added Pin To Net: NetName=LOC1 Pin=U4-9
+Added Net: Name=LOC1
+Added Pin To Net: NetName=LOC2 Pin=R22-1
+Added Pin To Net: NetName=LOC2 Pin=U2-9
+Added Net: Name=LOC2
+Added Pin To Net: NetName=NetC3_2 Pin=C3-2
+Added Pin To Net: NetName=NetC3_2 Pin=R3-2
+Added Pin To Net: NetName=NetC3_2 Pin=R4-1
+Added Pin To Net: NetName=NetC3_2 Pin=R8-1
+Added Net: Name=NetC3_2
+Added Pin To Net: NetName=NetC22_1 Pin=C22-1
+Added Pin To Net: NetName=NetC22_1 Pin=D14-A
+Added Pin To Net: NetName=NetC22_1 Pin=D15-A
+Added Pin To Net: NetName=NetC22_1 Pin=D16-A
+Added Pin To Net: NetName=NetC22_1 Pin=D17-K
+Added Pin To Net: NetName=NetC22_1 Pin=R77-2
+Added Pin To Net: NetName=NetC22_1 Pin=U2-7
+Added Net: Name=NetC22_1
+Added Pin To Net: NetName=NetC24_1 Pin=C24-1
+Added Pin To Net: NetName=NetC24_1 Pin=R15-1
+Added Pin To Net: NetName=NetC24_1 Pin=R19-2
+Added Pin To Net: NetName=NetC24_1 Pin=U3-3
+Added Net: Name=NetC24_1
+Added Pin To Net: NetName=NetC54_1 Pin=C54-1
+Added Pin To Net: NetName=NetC54_1 Pin=L1-1
+Added Pin To Net: NetName=NetC54_1 Pin=U3-6
+Added Net: Name=NetC54_1
+Added Pin To Net: NetName=NetC54_2 Pin=C54-2
+Added Pin To Net: NetName=NetC54_2 Pin=U3-1
+Added Net: Name=NetC54_2
+Added Pin To Net: NetName=NetC83_2 Pin=C83-2
+Added Pin To Net: NetName=NetC83_2 Pin=C84-1
+Added Pin To Net: NetName=NetC83_2 Pin=D7-K
+Added Pin To Net: NetName=NetC83_2 Pin=U3-4
+Added Pin To Net: NetName=NetC83_2 Pin=U3-5
+Added Net: Name=NetC83_2
+Added Pin To Net: NetName=NetC86_1 Pin=C86-1
+Added Pin To Net: NetName=NetC86_1 Pin=R23-1
+Added Pin To Net: NetName=NetC86_1 Pin=R27-2
+Added Pin To Net: NetName=NetC86_1 Pin=U5-3
+Added Net: Name=NetC86_1
+Added Pin To Net: NetName=NetC89_1 Pin=C89-1
+Added Pin To Net: NetName=NetC89_1 Pin=L2-1
+Added Pin To Net: NetName=NetC89_1 Pin=U5-6
+Added Net: Name=NetC89_1
+Added Pin To Net: NetName=NetC89_2 Pin=C89-2
+Added Pin To Net: NetName=NetC89_2 Pin=U5-1
+Added Net: Name=NetC89_2
+Added Pin To Net: NetName=NetC92_2 Pin=C92-2
+Added Pin To Net: NetName=NetC92_2 Pin=C93-1
+Added Pin To Net: NetName=NetC92_2 Pin=D10-K
+Added Pin To Net: NetName=NetC92_2 Pin=U5-4
+Added Pin To Net: NetName=NetC92_2 Pin=U5-5
+Added Net: Name=NetC92_2
+Added Pin To Net: NetName=NetC96_1 Pin=C96-1
+Added Pin To Net: NetName=NetC96_1 Pin=D9-A
+Added Pin To Net: NetName=NetC96_1 Pin=D11-A
+Added Pin To Net: NetName=NetC96_1 Pin=D12-A
+Added Pin To Net: NetName=NetC96_1 Pin=D13-K
+Added Pin To Net: NetName=NetC96_1 Pin=R78-2
+Added Pin To Net: NetName=NetC96_1 Pin=U4-7
+Added Net: Name=NetC96_1
+Added Pin To Net: NetName=NetLED1_A Pin=LED1-A
+Added Pin To Net: NetName=NetLED1_A Pin=R13-2
+Added Net: Name=NetLED1_A
+Added Pin To Net: NetName=NetLED2_A Pin=LED2-A
+Added Pin To Net: NetName=NetLED2_A Pin=R14-2
+Added Net: Name=NetLED2_A
+Added Pin To Net: NetName=NetP1_1 Pin=P1-1
+Added Pin To Net: NetName=NetP1_1 Pin=R1-2
+Added Net: Name=NetP1_1
+Added Pin To Net: NetName=NetP1_2 Pin=P1-2
+Added Pin To Net: NetName=NetP1_2 Pin=R5-2
+Added Net: Name=NetP1_2
+Added Pin To Net: NetName=NetQ1_2 Pin=Q1-2
+Added Pin To Net: NetName=NetQ1_2 Pin=R16-2
+Added Net: Name=NetQ1_2
+Added Pin To Net: NetName=NetQ2_2 Pin=Q2-2
+Added Pin To Net: NetName=NetQ2_2 Pin=R17-2
+Added Net: Name=NetQ2_2
+Added Pin To Net: NetName=NetQ3_2 Pin=Q3-2
+Added Pin To Net: NetName=NetQ3_2 Pin=R18-2
+Added Net: Name=NetQ3_2
+Added Pin To Net: NetName=NetQ4_2 Pin=Q4-2
+Added Pin To Net: NetName=NetQ4_2 Pin=R20-2
+Added Net: Name=NetQ4_2
+Added Pin To Net: NetName=NetQ5_2 Pin=Q5-2
+Added Pin To Net: NetName=NetQ5_2 Pin=R21-2
+Added Net: Name=NetQ5_2
+Added Pin To Net: NetName=NetQ6_2 Pin=Q6-2
+Added Pin To Net: NetName=NetQ6_2 Pin=R22-2
+Added Net: Name=NetQ6_2
+Added Pin To Net: NetName=NetQ7_2 Pin=Q7-2
+Added Pin To Net: NetName=NetQ7_2 Pin=R24-2
+Added Net: Name=NetQ7_2
+Added Pin To Net: NetName=NetQ8_2 Pin=Q8-2
+Added Pin To Net: NetName=NetQ8_2 Pin=R25-2
+Added Net: Name=NetQ8_2
+Added Pin To Net: NetName=NetQ9_2 Pin=Q9-2
+Added Pin To Net: NetName=NetQ9_2 Pin=R26-2
+Added Net: Name=NetQ9_2
+Added Pin To Net: NetName=NetQ10_2 Pin=Q10-2
+Added Pin To Net: NetName=NetQ10_2 Pin=R28-2
+Added Net: Name=NetQ10_2
+Added Pin To Net: NetName=NetQ11_2 Pin=Q11-2
+Added Pin To Net: NetName=NetQ11_2 Pin=R29-2
+Added Net: Name=NetQ11_2
+Added Pin To Net: NetName=NetQ12_2 Pin=Q12-2
+Added Pin To Net: NetName=NetQ12_2 Pin=R30-2
+Added Net: Name=NetQ12_2
+Added Pin To Net: NetName=NetR7_1 Pin=R7-1
+Added Pin To Net: NetName=NetR7_1 Pin=U1-54
+Added Net: Name=NetR7_1
+Added Pin To Net: NetName=NetR10_2 Pin=R10-2
+Added Pin To Net: NetName=NetR10_2 Pin=R11-2
+Added Pin To Net: NetName=NetR10_2 Pin=S2-2
+Added Pin To Net: NetName=NetR10_2 Pin=S2-2
+Added Net: Name=NetR10_2
+Added Pin To Net: NetName=PWM1AH Pin=U1-38
+Added Pin To Net: NetName=PWM1AH Pin=U4-1
+Added Net: Name=PWM1AH
+Added Pin To Net: NetName=PWM1AL Pin=U1-39
+Added Pin To Net: NetName=PWM1AL Pin=U4-4
+Added Net: Name=PWM1AL
+Added Pin To Net: NetName=PWM1BH Pin=U1-44
+Added Pin To Net: NetName=PWM1BH Pin=U4-2
+Added Net: Name=PWM1BH
+Added Pin To Net: NetName=PWM1BL Pin=U1-45
+Added Pin To Net: NetName=PWM1BL Pin=U4-5
+Added Net: Name=PWM1BL
+Added Pin To Net: NetName=PWM1CH Pin=U1-46
+Added Pin To Net: NetName=PWM1CH Pin=U4-3
+Added Net: Name=PWM1CH
+Added Pin To Net: NetName=PWM1CL Pin=U1-47
+Added Pin To Net: NetName=PWM1CL Pin=U4-6
+Added Net: Name=PWM1CL
+Added Pin To Net: NetName=PWM2AH Pin=U1-3
+Added Pin To Net: NetName=PWM2AH Pin=U2-1
+Added Net: Name=PWM2AH
+Added Pin To Net: NetName=PWM2AL Pin=U1-4
+Added Pin To Net: NetName=PWM2AL Pin=U2-4
+Added Net: Name=PWM2AL
+Added Pin To Net: NetName=PWM2BH Pin=U1-5
+Added Pin To Net: NetName=PWM2BH Pin=U2-2
+Added Net: Name=PWM2BH
+Added Pin To Net: NetName=PWM2BL Pin=U1-6
+Added Pin To Net: NetName=PWM2BL Pin=U2-5
+Added Net: Name=PWM2BL
+Added Pin To Net: NetName=PWM2CH Pin=U1-7
+Added Pin To Net: NetName=PWM2CH Pin=U2-3
+Added Net: Name=PWM2CH
+Added Pin To Net: NetName=PWM2CL Pin=U1-8
+Added Pin To Net: NetName=PWM2CL Pin=U2-6
+Added Net: Name=PWM2CL
+Added Pin To Net: NetName=RST Pin=C8-2
+Added Pin To Net: NetName=RST Pin=P4-1
+Added Pin To Net: NetName=RST Pin=R2-2
+Added Pin To Net: NetName=RST Pin=R7-2
+Added Pin To Net: NetName=RST Pin=S1-2
+Added Pin To Net: NetName=RST Pin=S1-2
+Added Net: Name=RST
+Added Pin To Net: NetName=SWCLK Pin=P4-7
+Added Pin To Net: NetName=SWCLK Pin=U1-62
+Added Net: Name=SWCLK
+Added Pin To Net: NetName=SWDIO Pin=P4-9
+Added Pin To Net: NetName=SWDIO Pin=U1-63
+Added Net: Name=SWDIO
+Added Pin To Net: NetName=UART_RX Pin=R1-1
+Added Pin To Net: NetName=UART_RX Pin=U1-18
+Added Net: Name=UART_RX
+Added Pin To Net: NetName=UART_TX Pin=R5-1
+Added Pin To Net: NetName=UART_TX Pin=U1-19
+Added Net: Name=UART_TX
+Added Pin To Net: NetName=VBA1 Pin=C85-2
+Added Pin To Net: NetName=VBA1 Pin=D9-K
+Added Pin To Net: NetName=VBA1 Pin=U4-20
+Added Net: Name=VBA1
+Added Pin To Net: NetName=VBA2 Pin=C21-2
+Added Pin To Net: NetName=VBA2 Pin=D14-K
+Added Pin To Net: NetName=VBA2 Pin=U2-20
+Added Net: Name=VBA2
+Added Pin To Net: NetName=VBAT Pin=C46-1
+Added Pin To Net: NetName=VBAT Pin=C47-1
+Added Pin To Net: NetName=VBAT Pin=C48-1
+Added Pin To Net: NetName=VBAT Pin=C49-1
+Added Pin To Net: NetName=VBAT Pin=C50-1
+Added Pin To Net: NetName=VBAT Pin=C51-1
+Added Pin To Net: NetName=VBAT Pin=C52-1
+Added Pin To Net: NetName=VBAT Pin=C53-1
+Added Pin To Net: NetName=VBAT Pin=C75-1
+Added Pin To Net: NetName=VBAT Pin=C76-2
+Added Pin To Net: NetName=VBAT Pin=C77-2
+Added Pin To Net: NetName=VBAT Pin=C78-2
+Added Pin To Net: NetName=VBAT Pin=C79-2
+Added Pin To Net: NetName=VBAT Pin=C80-2
+Added Pin To Net: NetName=VBAT Pin=C81-2
+Added Pin To Net: NetName=VBAT Pin=C82-2
+Added Pin To Net: NetName=VBAT Pin=D6-A
+Added Pin To Net: NetName=VBAT Pin=D7-A
+Added Pin To Net: NetName=VBAT Pin=D8-K
+Added Pin To Net: NetName=VBAT Pin=D10-A
+Added Pin To Net: NetName=VBAT Pin=P5-1
+Added Pin To Net: NetName=VBAT Pin=Q1-1
+Added Pin To Net: NetName=VBAT Pin=Q1-1
+Added Pin To Net: NetName=VBAT Pin=Q1-1
+Added Pin To Net: NetName=VBAT Pin=Q1-1
+Added Pin To Net: NetName=VBAT Pin=Q1-1
+Added Pin To Net: NetName=VBAT Pin=Q1-1
+Added Pin To Net: NetName=VBAT Pin=Q2-1
+Added Pin To Net: NetName=VBAT Pin=Q2-1
+Added Pin To Net: NetName=VBAT Pin=Q2-1
+Added Pin To Net: NetName=VBAT Pin=Q2-1
+Added Pin To Net: NetName=VBAT Pin=Q2-1
+Added Pin To Net: NetName=VBAT Pin=Q2-1
+Added Pin To Net: NetName=VBAT Pin=Q3-1
+Added Pin To Net: NetName=VBAT Pin=Q3-1
+Added Pin To Net: NetName=VBAT Pin=Q3-1
+Added Pin To Net: NetName=VBAT Pin=Q3-1
+Added Pin To Net: NetName=VBAT Pin=Q3-1
+Added Pin To Net: NetName=VBAT Pin=Q3-1
+Added Pin To Net: NetName=VBAT Pin=Q7-1
+Added Pin To Net: NetName=VBAT Pin=Q7-1
+Added Pin To Net: NetName=VBAT Pin=Q7-1
+Added Pin To Net: NetName=VBAT Pin=Q7-1
+Added Pin To Net: NetName=VBAT Pin=Q7-1
+Added Pin To Net: NetName=VBAT Pin=Q7-1
+Added Pin To Net: NetName=VBAT Pin=Q8-1
+Added Pin To Net: NetName=VBAT Pin=Q8-1
+Added Pin To Net: NetName=VBAT Pin=Q8-1
+Added Pin To Net: NetName=VBAT Pin=Q8-1
+Added Pin To Net: NetName=VBAT Pin=Q8-1
+Added Pin To Net: NetName=VBAT Pin=Q8-1
+Added Pin To Net: NetName=VBAT Pin=Q9-1
+Added Pin To Net: NetName=VBAT Pin=Q9-1
+Added Pin To Net: NetName=VBAT Pin=Q9-1
+Added Pin To Net: NetName=VBAT Pin=Q9-1
+Added Pin To Net: NetName=VBAT Pin=Q9-1
+Added Pin To Net: NetName=VBAT Pin=Q9-1
+Added Pin To Net: NetName=VBAT Pin=R4-2
+Added Pin To Net: NetName=VBAT Pin=R77-1
+Added Pin To Net: NetName=VBAT Pin=R78-1
+Added Net: Name=VBAT
+Added Pin To Net: NetName=VBB1 Pin=C90-2
+Added Pin To Net: NetName=VBB1 Pin=D11-K
+Added Pin To Net: NetName=VBB1 Pin=U4-17
+Added Net: Name=VBB1
+Added Pin To Net: NetName=VBB2 Pin=C29-2
+Added Pin To Net: NetName=VBB2 Pin=D15-K
+Added Pin To Net: NetName=VBB2 Pin=U2-17
+Added Net: Name=VBB2
+Added Pin To Net: NetName=VBC1 Pin=C91-2
+Added Pin To Net: NetName=VBC1 Pin=D12-K
+Added Pin To Net: NetName=VBC1 Pin=U4-14
+Added Net: Name=VBC1
+Added Pin To Net: NetName=VBC2 Pin=C35-2
+Added Pin To Net: NetName=VBC2 Pin=D16-K
+Added Pin To Net: NetName=VBC2 Pin=U2-14
+Added Net: Name=VBC2
+Added Pin To Net: NetName=VCC1V1 Pin=C1-2
+Added Pin To Net: NetName=VCC1V1 Pin=C2-2
+Added Pin To Net: NetName=VCC1V1 Pin=U1-58
+Added Net: Name=VCC1V1
+Added Pin To Net: NetName=VCC3V3 Pin=C9-2
+Added Pin To Net: NetName=VCC3V3 Pin=C10-1
+Added Pin To Net: NetName=VCC3V3 Pin=C11-2
+Added Pin To Net: NetName=VCC3V3 Pin=C12-1
+Added Pin To Net: NetName=VCC3V3 Pin=C13-2
+Added Pin To Net: NetName=VCC3V3 Pin=C16-2
+Added Pin To Net: NetName=VCC3V3 Pin=C17-2
+Added Pin To Net: NetName=VCC3V3 Pin=C18-2
+Added Pin To Net: NetName=VCC3V3 Pin=C86-2
+Added Pin To Net: NetName=VCC3V3 Pin=C87-2
+Added Pin To Net: NetName=VCC3V3 Pin=C88-1
+Added Pin To Net: NetName=VCC3V3 Pin=D5-K
+Added Pin To Net: NetName=VCC3V3 Pin=FB1-1
+Added Pin To Net: NetName=VCC3V3 Pin=L2-2
+Added Pin To Net: NetName=VCC3V3 Pin=P4-10
+Added Pin To Net: NetName=VCC3V3 Pin=R2-1
+Added Pin To Net: NetName=VCC3V3 Pin=R10-1
+Added Pin To Net: NetName=VCC3V3 Pin=R13-1
+Added Pin To Net: NetName=VCC3V3 Pin=R14-1
+Added Pin To Net: NetName=VCC3V3 Pin=R23-2
+Added Pin To Net: NetName=VCC3V3 Pin=U1-16
+Added Pin To Net: NetName=VCC3V3 Pin=U1-32
+Added Pin To Net: NetName=VCC3V3 Pin=U1-48
+Added Pin To Net: NetName=VCC3V3 Pin=U1-55
+Added Net: Name=VCC3V3
+Added Pin To Net: NetName=VCC5V Pin=C23-1
+Added Pin To Net: NetName=VCC5V Pin=C24-2
+Added Pin To Net: NetName=VCC5V Pin=C25-2
+Added Pin To Net: NetName=VCC5V Pin=L1-2
+Added Pin To Net: NetName=VCC5V Pin=P2-6
+Added Pin To Net: NetName=VCC5V Pin=P3-6
+Added Pin To Net: NetName=VCC5V Pin=R15-2
+Added Net: Name=VCC5V
+Added Pin To Net: NetName=VDDA Pin=C4-2
+Added Pin To Net: NetName=VDDA Pin=C7-2
+Added Pin To Net: NetName=VDDA Pin=FB1-2
+Added Pin To Net: NetName=VDDA Pin=R6-1
+Added Pin To Net: NetName=VDDA Pin=U1-28
+Added Net: Name=VDDA
+Added Pin To Net: NetName=VREFH Pin=C5-2
+Added Pin To Net: NetName=VREFH Pin=C6-2
+Added Pin To Net: NetName=VREFH Pin=R6-2
+Added Pin To Net: NetName=VREFH Pin=U1-29
+Added Net: Name=VREFH
+Added Pin To Net: NetName=VREFL Pin=C5-1
+Added Pin To Net: NetName=VREFL Pin=C6-1
+Added Pin To Net: NetName=VREFL Pin=R9-2
+Added Pin To Net: NetName=VREFL Pin=U1-26
+Added Net: Name=VREFL
+Added Pin To Net: NetName=VSA1 Pin=C85-1
+Added Pin To Net: NetName=VSA1 Pin=P8-1
+Added Pin To Net: NetName=VSA1 Pin=Q7-3
+Added Pin To Net: NetName=VSA1 Pin=Q7-3
+Added Pin To Net: NetName=VSA1 Pin=Q7-3
+Added Pin To Net: NetName=VSA1 Pin=Q10-1
+Added Pin To Net: NetName=VSA1 Pin=Q10-1
+Added Pin To Net: NetName=VSA1 Pin=Q10-1
+Added Pin To Net: NetName=VSA1 Pin=Q10-1
+Added Pin To Net: NetName=VSA1 Pin=Q10-1
+Added Pin To Net: NetName=VSA1 Pin=Q10-1
+Added Pin To Net: NetName=VSA1 Pin=U4-18
+Added Net: Name=VSA1
+Added Pin To Net: NetName=VSA2 Pin=C21-1
+Added Pin To Net: NetName=VSA2 Pin=P7-1
+Added Pin To Net: NetName=VSA2 Pin=Q1-3
+Added Pin To Net: NetName=VSA2 Pin=Q1-3
+Added Pin To Net: NetName=VSA2 Pin=Q1-3
+Added Pin To Net: NetName=VSA2 Pin=Q4-1
+Added Pin To Net: NetName=VSA2 Pin=Q4-1
+Added Pin To Net: NetName=VSA2 Pin=Q4-1
+Added Pin To Net: NetName=VSA2 Pin=Q4-1
+Added Pin To Net: NetName=VSA2 Pin=Q4-1
+Added Pin To Net: NetName=VSA2 Pin=Q4-1
+Added Pin To Net: NetName=VSA2 Pin=U2-18
+Added Net: Name=VSA2
+Added Pin To Net: NetName=VSB1 Pin=C90-1
+Added Pin To Net: NetName=VSB1 Pin=P10-1
+Added Pin To Net: NetName=VSB1 Pin=Q8-3
+Added Pin To Net: NetName=VSB1 Pin=Q8-3
+Added Pin To Net: NetName=VSB1 Pin=Q8-3
+Added Pin To Net: NetName=VSB1 Pin=Q11-1
+Added Pin To Net: NetName=VSB1 Pin=Q11-1
+Added Pin To Net: NetName=VSB1 Pin=Q11-1
+Added Pin To Net: NetName=VSB1 Pin=Q11-1
+Added Pin To Net: NetName=VSB1 Pin=Q11-1
+Added Pin To Net: NetName=VSB1 Pin=Q11-1
+Added Pin To Net: NetName=VSB1 Pin=U4-15
+Added Net: Name=VSB1
+Added Pin To Net: NetName=VSB2 Pin=C29-1
+Added Pin To Net: NetName=VSB2 Pin=P9-1
+Added Pin To Net: NetName=VSB2 Pin=Q2-3
+Added Pin To Net: NetName=VSB2 Pin=Q2-3
+Added Pin To Net: NetName=VSB2 Pin=Q2-3
+Added Pin To Net: NetName=VSB2 Pin=Q5-1
+Added Pin To Net: NetName=VSB2 Pin=Q5-1
+Added Pin To Net: NetName=VSB2 Pin=Q5-1
+Added Pin To Net: NetName=VSB2 Pin=Q5-1
+Added Pin To Net: NetName=VSB2 Pin=Q5-1
+Added Pin To Net: NetName=VSB2 Pin=Q5-1
+Added Pin To Net: NetName=VSB2 Pin=U2-15
+Added Net: Name=VSB2
+Added Pin To Net: NetName=VSC1 Pin=C91-1
+Added Pin To Net: NetName=VSC1 Pin=P12-1
+Added Pin To Net: NetName=VSC1 Pin=Q9-3
+Added Pin To Net: NetName=VSC1 Pin=Q9-3
+Added Pin To Net: NetName=VSC1 Pin=Q9-3
+Added Pin To Net: NetName=VSC1 Pin=Q12-1
+Added Pin To Net: NetName=VSC1 Pin=Q12-1
+Added Pin To Net: NetName=VSC1 Pin=Q12-1
+Added Pin To Net: NetName=VSC1 Pin=Q12-1
+Added Pin To Net: NetName=VSC1 Pin=Q12-1
+Added Pin To Net: NetName=VSC1 Pin=Q12-1
+Added Pin To Net: NetName=VSC1 Pin=U4-12
+Added Net: Name=VSC1
+Added Pin To Net: NetName=VSC2 Pin=C35-1
+Added Pin To Net: NetName=VSC2 Pin=P11-1
+Added Pin To Net: NetName=VSC2 Pin=Q3-3
+Added Pin To Net: NetName=VSC2 Pin=Q3-3
+Added Pin To Net: NetName=VSC2 Pin=Q3-3
+Added Pin To Net: NetName=VSC2 Pin=Q6-1
+Added Pin To Net: NetName=VSC2 Pin=Q6-1
+Added Pin To Net: NetName=VSC2 Pin=Q6-1
+Added Pin To Net: NetName=VSC2 Pin=Q6-1
+Added Pin To Net: NetName=VSC2 Pin=Q6-1
+Added Pin To Net: NetName=VSC2 Pin=Q6-1
+Added Pin To Net: NetName=VSC2 Pin=U2-12
+Added Net: Name=VSC2
+Added Pin To Net: NetName=VSSA Pin=C4-1
+Added Pin To Net: NetName=VSSA Pin=C7-1
+Added Pin To Net: NetName=VSSA Pin=FB2-2
+Added Pin To Net: NetName=VSSA Pin=R9-1
+Added Pin To Net: NetName=VSSA Pin=U1-27
+Added Net: Name=VSSA
+Added Class: Name=驱动板重画板原理图
+Added Room: Name=驱动板重画板原理图

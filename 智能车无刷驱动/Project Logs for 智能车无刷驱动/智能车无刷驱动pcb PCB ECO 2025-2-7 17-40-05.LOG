@@ -1,0 +1,179 @@
+Removed Pin From Net: NetName=VSC2 Pin=C87-1
+Removed Pin From Net: NetName=VSC2 Pin=U5-15
+Added Pin To Net: NetName=VSB2 Pin=C87-1
+Added Pin To Net: NetName=VSB2 Pin=U5-15
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C1 4.7uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C2 100nF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C3 4.7uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C4 100nF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C5 4.7uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C6 100nF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C7 4.7uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C8 100nF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C9 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C10 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C11 100nF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C12 100nF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C13 100nF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C14 100nF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C15 220pF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C16 220pF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C17 4.7uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C18 100nF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C19 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C20 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C21 100nF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C22 100nF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C23 100nF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C24 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C25 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C26 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C27 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C28 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C29 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C30 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C31 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C32 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C33 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C34 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C35 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C36 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C37 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C38 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C39 4.7uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C40 4.7uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C41 4.7uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C42 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C43 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C44 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C45 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C46 10pF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C47 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C48 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C49 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C50 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C51 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C52 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C53 4.7uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C54 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C55 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C56 100nF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C57 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C58 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C59 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C60 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C61 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C62 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C63 10pF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C64 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C65 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C66 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C67 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C68 2.2uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C69 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C70 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C71 100nF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C72 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C73 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C74 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C75 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C76 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C77 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C78 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C79 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C80 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C81 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C82 100nF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C83 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C84 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C85 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C86 4.7uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C87 4.7uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C88 4.7uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C89 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C90 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C91 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C92 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C93 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component C94 22uF  
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component D1 B5819WS
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component D2 B5819WS
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component D3 SMAJ16CA
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component D4 SMAJ16CA
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component D5 B5819WS
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component D6 B5819WS
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component D7 B5819WS
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component D8 BZT52C15
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component D9 B5819WS
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component D10 B5819WS
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component D11 B5819WS
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component D12 BZT52C15
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component FB1 120R @100MHz 500mA
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component FB2 120R @100MHz 500mA
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component L1 4.7uH 2A
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component L2 4.7uH 2A
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component LED1 红色贴片LED
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component LED2 蓝色贴片LED
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component P1 WirePad
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component P2 WirePad
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component P3 ZH1.5-6P
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component P4 ZH1.5-6P
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component P5 WirePad
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component P6 WirePad
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component P7 WirePad
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component P8 WirePad
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component P9 WirePad
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component P10 WirePad
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component P11 XH2.54-3P
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component Q1 TPN2R703NL
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component Q2 TPN2R703NL
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component Q3 TPN2R703NL
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component Q4 TPN2R703NL
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component Q5 TPN2R703NL
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component Q6 TPN2R703NL
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component Q7 TPN2R703NL
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component Q8 TPN2R703NL
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component Q9 TPN2R703NL
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component Q10 TPN2R703NL
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component Q11 TPN2R703NL
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component Q12 TPN2R703NL
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R1 73.2K ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R2 10K ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R3 10K ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R4 45.3K ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R5 100R ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R6 10K ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R7 100R ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R8 4.7K ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R9 100R ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R10 1K ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R11 1K ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R12 0R ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R13 0R ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R14 4.7R ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R15 4.7R ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R16 4.7R ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R17 4.7R ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R18 1K ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R19 4.7R ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R20 4.7R ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R21 100R ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R22 4.7R ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R23 4.7R ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R24 10K ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R25 4.7R ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R26 4.7R ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R27 100R ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R28 100R ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R29 100R ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R30 4.7R ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component R31 4.7R ±1%
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component S1 KEY-TS1145
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component S2 KEY-TS1145
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component U1 CYT2BL3CAx
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component U2 RY9121E
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component U3 RY9121E
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component U4 FD6288Q
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component U5 FD6288Q
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component Y1 16MHz 20pF
+Added Room: Name=智能车无刷驱动原理图

@@ -1,0 +1,42 @@
+Removed Pin From Net: NetName=NetLED5_C Pin=R25-1
+Removed Pin From Net: NetName=GND Pin=R25-2
+Change Component Comment : Designator=R5 Old Comment=30K ±1% New Comment=20K ±1%
+Change Component Comment : Designator=R6 Old Comment=30K ±1% New Comment=20K ±1%
+Change Component Comment : Designator=R17 Old Comment=30K ±1% New Comment=20K ±1%
+Change Component Comment : Designator=R18 Old Comment=30K ±1% New Comment=20K ±1%
+Change component parameters: Designator = "R5" ("R5"); Footprint = "RESC1608[0603]S-N"; UniqueID = "\QAUMXWFC" ("\QAUMXWFC")
+Change component parameters (AddParameter): Name = "Power"; Value = "1/8W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "20K"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R6" ("R6"); Footprint = "RESC1608[0603]S-N"; UniqueID = "\FLKXOZRJ" ("\FLKXOZRJ")
+Change component parameters (AddParameter): Name = "Power"; Value = "1/8W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "20K"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R17" ("R17"); Footprint = "RESC1608[0603]S-N"; UniqueID = "\IKXWGXTM" ("\IKXWGXTM")
+Change component parameters (AddParameter): Name = "Power"; Value = "1/8W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "20K"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R18" ("R18"); Footprint = "RESC1608[0603]S-N"; UniqueID = "\MRPSXNLY" ("\MRPSXNLY")
+Change component parameters (AddParameter): Name = "Power"; Value = "1/8W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "20K"; VariantName = "[No Variations]"
+Added Component: Designator=LED5(红色LED)
+Add component (AddParameter): Name = "PartNumber"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price(RMB)"; Value = "0.00"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Added Component: Designator=R25(RESC1608[0603]S-N)
+Add component (AddParameter): Name = "Power"; Value = "1/8W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "20K"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=VIN Pin=LED5-A
+Added Pin To Net: NetName=NetLED5_C Pin=LED5-C
+Added Pin To Net: NetName=NetLED5_C Pin=R25-1
+Added Pin To Net: NetName=GND Pin=R25-2
+Added Member To Class: ClassName=四路舵机电源板原理图 Member=Component LED5 红色贴片LED

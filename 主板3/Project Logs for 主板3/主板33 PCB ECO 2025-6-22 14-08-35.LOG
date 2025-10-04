@@ -1,0 +1,4 @@
+Change Component Designator: OldDesignator=P5 NewDesignator=P6
+Added Member To Class: ClassName=TC264主板原理图 Member=Component P6 Header-D-F 2x5P
+Added Member To Class: ClassName=TC264主板原理图 Member=Component U1 TC264_CoreBoard
+Added Room: Name=TC264主板原理图

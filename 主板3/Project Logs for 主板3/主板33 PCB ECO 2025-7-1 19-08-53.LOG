@@ -1,0 +1,15 @@
+Removed Pin From Net: NetName=VCC5V Pin=D1-K
+Removed Pin From Net: NetName=VCCBAT Pin=D4-A
+Removed Member From Class: ClassName=TC264主板原理图 Member=D1
+Removed Member From Class: ClassName=TC264主板原理图 Member=D4
+Added Pin To Net: NetName=VCC5V Pin=C2-2
+Added Pin To Net: NetName=VCC5V Pin=C3-2
+Added Pin To Net: NetName=VCC5V Pin=C4-2
+Added Pin To Net: NetName=VCC5V Pin=C5-2
+Added Pin To Net: NetName=VCCBAT Pin=C6-2
+Added Pin To Net: NetName=VCCBAT Pin=C7-2
+Added Pin To Net: NetName=VCCBAT Pin=C8-2
+Added Pin To Net: NetName=VCCBAT Pin=C9-2
+Added Pin To Net: NetName=VCC5V Pin=L1-2
+Added Pin To Net: NetName=VCCBAT Pin=R3-2
+Added Pin To Net: NetName=VCCBAT Pin=U2-2

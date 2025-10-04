@@ -1,0 +1,139 @@
+Removed Pin From Net: NetName=GND Pin=LED1-C
+Removed Pin From Net: NetName=VCC5V Pin=R2-2
+Removed Pin From Net: NetName=NetR1_1 Pin=R6-2
+Removed Pin From Net: NetName=GND Pin=R7-1
+Removed Pin From Net: NetName=NetR3_1 Pin=R7-2
+Removed Pin From Net: NetName=GND Pin=U2-0
+Removed Member From Class: ClassName=TC264主板原理图 Member=LED1
+Removed Member From Class: ClassName=TC264主板原理图 Member=R7
+Change Component Footprint: Designator=C1 Old Footprint=0603C New Footprint=CAPC2012[0805]S-N
+Change Component Footprint: Designator=C2 Old Footprint=0603C New Footprint=CAPC2012[0805]S-N
+Change Component Footprint: Designator=C3 Old Footprint=0603C New Footprint=CAPC2012[0805]S-N
+Change Component Footprint: Designator=C4 Old Footprint=0603C New Footprint=CAPC2012[0805]S-N
+Change Component Footprint: Designator=C5 Old Footprint=0603C New Footprint=CAPC2012[0805]S-N
+Change Component Footprint: Designator=C6 Old Footprint=0603C New Footprint=CAPC2012[0805]S-N
+Change Component Footprint: Designator=C7 Old Footprint=0603C New Footprint=CAPC2012[0805]S-N
+Change Component Footprint: Designator=C8 Old Footprint=0603C New Footprint=CAPC2012[0805]S-N
+Change Component Footprint: Designator=C9 Old Footprint=0603C New Footprint=CAPC2012[0805]S-N
+Change Component Footprint: Designator=C14 Old Footprint=0603C New Footprint=CAPC2012[0805]S-N
+Change Component Footprint: Designator=C15 Old Footprint=0603C New Footprint=CAPC2012[0805]S-N
+Change Component Comment : Designator=R2 Old Comment=4.7K ±1% New Comment=10.2K ±1%
+Change Component Comment : Designator=C15 Old Comment=4.7nF 50V X7R New Comment=4.7nF  
+Change Component Comment : Designator=C6 Old Comment=4.7nF 50V X7R New Comment=4.7uF  
+Change Component Comment : Designator=C7 Old Comment=4.7nF 50V X7R New Comment=4.7uF  
+Change Component Comment : Designator=C8 Old Comment=4.7nF 50V X7R New Comment=4.7uF  
+Change Component Comment : Designator=C9 Old Comment=4.7nF 50V X7R New Comment=4.7uF  
+Change Component Comment : Designator=C2 Old Comment=4.7nF 50V X7R New Comment=47uF  
+Change Component Comment : Designator=C3 Old Comment=4.7nF 50V X7R New Comment=47uF  
+Change Component Comment : Designator=C4 Old Comment=4.7nF 50V X7R New Comment=47uF  
+Change Component Comment : Designator=C5 Old Comment=4.7nF 50V X7R New Comment=47uF  
+Change Component Comment : Designator=L1 Old Comment=7.8uH 5A New Comment=6.8uH 5A
+Change Component Comment : Designator=R6 Old Comment=10.2K ±1% New Comment=43K ±1%
+Change Component Comment : Designator=C1 Old Comment=100nF 50V X7R New Comment=100nF  
+Change Component Comment : Designator=R3 Old Comment=173K ±1% New Comment=180K ±1%
+Change Component Comment : Designator=C14 Old Comment=220pF 50V X7R New Comment=0.1uF  
+Change component parameters: Designator = "L1" ("L1"); Footprint = "0630 TPC 7*7*3"; UniqueID = "\FOXWXQCW" ("\FOXWXQCW")
+Change component parameters (AddParameter): Name = "DCR"; Value = ".5m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Imax"; Value = "5A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price(RMB)"; Value = "0.000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "6.8uH"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R2" ("R2"); Footprint = "RESC1608[0603]S-N"; UniqueID = "\AUKTARJT" ("\AUKTARJT")
+Change component parameters (AddParameter): Name = "Power"; Value = "1/8W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "10.2K"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R3" ("R3"); Footprint = "RESC1608[0603]S-N"; UniqueID = "\WIZUYORQ" ("\WIZUYORQ")
+Change component parameters (AddParameter): Name = "Power"; Value = "1/8W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "180K"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R6" ("R6"); Footprint = "RESC1608[0603]S-N"; UniqueID = "\UPCJEHYU" ("\UPCJEHYU")
+Change component parameters (AddParameter): Name = "Power"; Value = "1/8W"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "43K"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C1" ("C1"); Footprint = "0603C"; UniqueID = "\EQEHZXOO" ("\EQEHZXOO")
+Change component parameters (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "100nF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C15" ("C15"); Footprint = "0603C"; UniqueID = "\AQIXIVTI" ("\AQIXIVTI")
+Change component parameters (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "4.7nF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C2" ("C2"); Footprint = "0603C"; UniqueID = "\VGUTSMIV" ("\VGUTSMIV")
+Change component parameters (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "47uF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C3" ("C3"); Footprint = "0603C"; UniqueID = "\PRWRSDKO" ("\PRWRSDKO")
+Change component parameters (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "47uF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C4" ("C4"); Footprint = "0603C"; UniqueID = "\QUSUKKPA" ("\QUSUKKPA")
+Change component parameters (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "47uF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C5" ("C5"); Footprint = "0603C"; UniqueID = "\KPNYHCTW" ("\KPNYHCTW")
+Change component parameters (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "47uF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C6" ("C6"); Footprint = "0603C"; UniqueID = "\FXDTYVVY" ("\FXDTYVVY")
+Change component parameters (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "4.7uF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C7" ("C7"); Footprint = "0603C"; UniqueID = "\DGZKKCEJ" ("\DGZKKCEJ")
+Change component parameters (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "4.7uF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C8" ("C8"); Footprint = "0603C"; UniqueID = "\SUIYURYB" ("\SUIYURYB")
+Change component parameters (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "4.7uF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C9" ("C9"); Footprint = "0603C"; UniqueID = "\WTXFLZLM" ("\WTXFLZLM")
+Change component parameters (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "4.7uF"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C14" ("C14"); Footprint = "0603C"; UniqueID = "\FRXCIXGZ" ("\FRXCIXGZ")
+Change component parameters (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "0.1uF"; VariantName = "[No Variations]"
+Added Component: Designator=B1(BEEP 9x5.5mm)
+Added Component: Designator=Q1(SOT-23)
+Add component (AddParameter): Name = "PartNumber"; Value = "S8050"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price(RMB)"; Value = "0.000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "8-Jun-2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "July-2002: Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Temperature"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R88(RESC1608[0603]S-N)
+Add component (AddParameter): Name = "Power"; Value = "1/8W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10R"; VariantName = "[No Variations]"
+Added Component: Designator=R89(RESC1608[0603]S-N)
+Add component (AddParameter): Name = "Power"; Value = "1/8W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4.7K"; VariantName = "[No Variations]"
+Added Component: Designator=R90(RESC1608[0603]S-N)
+Add component (AddParameter): Name = "Power"; Value = "1/8W"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "±1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1K"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=VCCBAT Pin=C14-2
+Added Pin To Net: NetName=GND Pin=Q1-2
+Added Pin To Net: NetName=GND Pin=R2-1
+Added Pin To Net: NetName=NetR1_1 Pin=R2-2
+Added Pin To Net: NetName=NetR3_1 Pin=R6-2
+Added Pin To Net: NetName=VCC3V3 Pin=R88-1
+Added Pin To Net: NetName=33.10 Pin=R89-1
+Added Pin To Net: NetName=33.10 Pin=R90-1
+Added Pin To Net: NetName=GND Pin=R90-2
+Added Pin To Net: NetName=NetB1_1 Pin=B1-1
+Added Pin To Net: NetName=NetB1_1 Pin=R88-2
+Added Net: Name=NetB1_1
+Added Pin To Net: NetName=NetB1_2 Pin=B1-2
+Added Pin To Net: NetName=NetB1_2 Pin=Q1-3
+Added Net: Name=NetB1_2
+Added Pin To Net: NetName=NetQ1_1 Pin=Q1-1
+Added Pin To Net: NetName=NetQ1_1 Pin=R89-2
+Added Net: Name=NetQ1_1
+Added Pin To Net: NetName=NetR4_2 Pin=R4-2
+Added Net: Name=NetR4_2
+Added Member To Class: ClassName=TC264主板原理图 Member=Component B1 BEEP
+Added Member To Class: ClassName=TC264主板原理图 Member=Component Q1 S8050
+Added Member To Class: ClassName=TC264主板原理图 Member=Component R88 10R ±1%
+Added Member To Class: ClassName=TC264主板原理图 Member=Component R89 4.7K ±1%
+Added Member To Class: ClassName=TC264主板原理图 Member=Component R90 1K ±1%
+Added Room: Name=TC264主板原理图

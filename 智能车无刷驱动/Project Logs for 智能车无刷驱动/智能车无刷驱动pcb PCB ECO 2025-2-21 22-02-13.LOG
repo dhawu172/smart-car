@@ -1,0 +1,43 @@
+Removed Pin From Net: NetName=VSC1 Pin=C40-1
+Removed Pin From Net: NetName=VBAT Pin=D1-A
+Removed Pin From Net: NetName=NetC9_2 Pin=D1-K
+Removed Pin From Net: NetName=VBA2 Pin=D9-K
+Removed Pin From Net: NetName=VBB2 Pin=D10-K
+Removed Pin From Net: NetName=VBC2 Pin=D11-K
+Removed Pin From Net: NetName=VBAT Pin=LED1-C
+Removed Pin From Net: NetName=BATADC Pin=LED2-C
+Removed Pin From Net: NetName=VSC1 Pin=U4-15
+Added Component: Designator=D1(SOD-323)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "B5819WS"; VariantName = "[No Variations]"
+Added Component: Designator=D9(SOD-323)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "B5819WS"; VariantName = "[No Variations]"
+Added Component: Designator=D10(SOD-323)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "B5819WS"; VariantName = "[No Variations]"
+Added Component: Designator=D11(SOD-323)
+Add component (AddParameter): Name = "Revision"; Value = "V1.0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "B5819WS"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=C7-1
+Added Pin To Net: NetName=GND Pin=C8-1
+Added Pin To Net: NetName=VSB1 Pin=C40-1
+Added Pin To Net: NetName=VBAT Pin=D1-A
+Added Pin To Net: NetName=NetC9_2 Pin=D1-K
+Added Pin To Net: NetName=NetC24_1 Pin=D5-A
+Added Pin To Net: NetName=NetC24_1 Pin=D6-A
+Added Pin To Net: NetName=NetC24_1 Pin=D7-A
+Added Pin To Net: NetName=NetC80_1 Pin=D9-A
+Added Pin To Net: NetName=VBA2 Pin=D9-K
+Added Pin To Net: NetName=NetC80_1 Pin=D10-A
+Added Pin To Net: NetName=VBB2 Pin=D10-K
+Added Pin To Net: NetName=NetC80_1 Pin=D11-A
+Added Pin To Net: NetName=VBC2 Pin=D11-K
+Added Pin To Net: NetName=GND Pin=D13-A
+Added Pin To Net: NetName=GND Pin=LED1-C
+Added Pin To Net: NetName=LEDMOD Pin=LED2-C
+Added Pin To Net: NetName=GND Pin=P?-6
+Added Pin To Net: NetName=GND Pin=P?-8
+Added Pin To Net: NetName=VSB1 Pin=U4-15
+Added Member To Class: ClassName=智能车无刷驱动原理图 Member=Component P1 WirePad
+Added Room: Name=智能车无刷驱动原理图
